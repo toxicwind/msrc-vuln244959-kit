@@ -1,0 +1,13 @@
+{
+  "name": "poc-vuln-244959-unprivileged-ext",
+  "displayName": "VULN-244959 Unprivileged Extension Boundary Bypass PoC",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.129.0"
+  },
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./extension.js",
+  "permissions": []
+}

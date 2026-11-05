@@ -1,0 +1,10 @@
+# Logs
+*.log
+*.log.txt
+
+# Build
+build/
+dist/
+
+# Node
+node_modules/
